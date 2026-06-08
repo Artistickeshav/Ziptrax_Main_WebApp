@@ -1,0 +1,24 @@
+<svg viewBox="0 0 860 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="860" height="620" rx="42" fill="#081220" />
+  <defs>
+    <linearGradient id="techGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5BE4FF" />
+      <stop offset="1" stop-color="#48FFB2" />
+    </linearGradient>
+  </defs>
+  <rect x="80" y="80" width="700" height="460" rx="34" fill="#091826" stroke="#48FFB2" stroke-opacity="0.15" stroke-width="4" />
+  <rect x="130" y="140" width="220" height="140" rx="22" fill="#0D1A2A" stroke="#5BE4FF" stroke-opacity="0.18" stroke-width="3" />
+  <rect x="510" y="140" width="220" height="140" rx="22" fill="#0D1A2A" stroke="#48FFB2" stroke-opacity="0.18" stroke-width="3" />
+  <rect x="130" y="340" width="220" height="120" rx="22" fill="#0D1A2A" stroke="#48FFB2" stroke-opacity="0.18" stroke-width="3" />
+  <rect x="510" y="340" width="220" height="120" rx="22" fill="#0D1A2A" stroke="#5BE4FF" stroke-opacity="0.18" stroke-width="3" />
+  <path d="M410 130L410 500" stroke="#48FFB2" stroke-dasharray="8 12" opacity="0.35" />
+  <path d="M100 300L760 300" stroke="#5BE4FF" stroke-dasharray="8 12" opacity="0.35" />
+  <circle cx="400" cy="300" r="80" fill="url(#techGrad)" fill-opacity="0.12" />
+  <circle cx="400" cy="300" r="38" stroke="#48FFB2" stroke-width="4" />
+  <g opacity="0.8">
+    <circle cx="385" cy="278" r="6" fill="#48FFB2" />
+    <circle cx="415" cy="278" r="6" fill="#5BE4FF" />
+    <circle cx="385" cy="322" r="6" fill="#5BE4FF" />
+    <circle cx="415" cy="322" r="6" fill="#48FFB2" />
+  </g>
+</svg>
