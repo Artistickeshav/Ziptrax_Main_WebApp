@@ -15,13 +15,13 @@ const applicationMappings = [
     name: "Investyz",
     role: "Capital access for physical infrastructure",
     description:
-      "Investyz belongs in the applications story because it connects the Ziptrax ecosystem to deployable real-world infrastructure such as EV charging, battery storage, renewable energy, and data centers.",
+      "Investyz belongs in the applications narrative because it connects the Ziptrax ecosystem to deployable real-world infrastructure such as EV charging, battery storage, renewable energy, and data centers.",
   },
   {
     name: "ZipBattery",
     role: "Operational monitoring in the field",
     description:
-      "ZipBattery supports the daily application layer by helping operators monitor EV battery health, respond earlier to risk, and optimize performance in live deployments.",
+      "ZipBattery supports the daily application layer by verifying cell and battery authenticity through secure QR audit data, helping operators confirm chemistry, credentials, and compliance before reuse.",
   },
   {
     name: "Battery Aadhaar",
@@ -53,7 +53,7 @@ export default function WorkflowPage() {
           <SectionHeader
             eyebrow="Use flow"
             title="A battery should move through a managed lifecycle, not a blind one"
-            description="This page is now framed around how Ziptrax can help teams evaluate, monitor, repurpose, and redeploy batteries across EV and storage ecosystems."
+            description="Ziptrax helps teams evaluate, monitor, repurpose, and redeploy batteries across EV and storage ecosystems."
           />
           <div className="image-frame motion-card overflow-hidden rounded-[28px] border border-emerald-100">
             <div className="relative aspect-[4/3]">

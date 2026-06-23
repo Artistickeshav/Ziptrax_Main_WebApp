@@ -9,13 +9,13 @@ const previewPages = [
   {
     title: "Technology",
     description:
-      "Understand how Ziptrax frames AI-led battery monitoring, lifecycle insight, and circular battery management.",
+      "Understand how Ziptrax frames ESG-aligned battery monitoring, lifecycle insight, and circular battery management.",
     href: "/platform",
   },
   {
     title: "Applications",
     description:
-      "Follow how auditing, repurposing, refabrication, and redeployment fit real EV, swapping, and storage workflows.",
+      "Follow how auditing, repurposing, refabrication, and secure QR redeployment fit real EV, swapping, and storage workflows—backed by decentralized infrastructure investments.",
     href: "/workflow",
   },
   {
@@ -33,7 +33,7 @@ export default function HomePage() {
         <PageHero
           eyebrow="Ziptrax Cleantech"
           title="Longer-life, smarter lithium-ion battery systems for EV and energy storage"
-          description="Ziptrax Cleantech Private Limited presents itself as a battery lifecycle company focused on AI-based monitoring, second-life lithium-ion use, and cleaner cradle-to-grave battery management for EV, swapping, and BESS applications."
+          description="Ziptrax Cleantech is a premier battery lifecycle company. We deliver ESG-aligned monitoring, second-life lithium-ion repurposing, and clean, cradle-to-grave management for EV, battery swapping, and BESS applications."
           actions={
             <>
               <Link
@@ -82,8 +82,8 @@ export default function HomePage() {
       <section className="space-y-8">
         <SectionHeader
           eyebrow="What Ziptrax does"
-          title="Battery lifecycle management with second-life thinking built in"
-          description="Ziptrax focuses on auditing lithium-ion assets, monitoring performance, deciding second-life fit, and extending battery value before recovery."
+          title="Battery lifecycle management with second-life engineering and clean-tech infrastructure built in"
+          description="We optimize the entire lithium-ion lifecycle by engineering premium second-life hardware, verifying cell integrity via secure QR authentication, and leveraging a DePIN infrastructure platform to drive fiat- and crypto-funded clean energy yields."
         />
         <div className="grid gap-5 lg:grid-cols-3">
           {previewPages.map((page) => (
@@ -105,8 +105,8 @@ export default function HomePage() {
         <div>
           <SectionHeader
             eyebrow="Core capabilities"
-            title="Three pillars now reflect the real Ziptrax narrative"
-            description="Instead of talking about page structure, the homepage now anchors the company around lifecycle intelligence, AI-backed monitoring, and circular battery operations."
+            title="Three pillars that define Ziptrax’s ESG-driven battery lifecycle platform"
+            description=""
           />
           <div className="mt-6 space-y-4">
             {platformPillars.map((pillar) => (

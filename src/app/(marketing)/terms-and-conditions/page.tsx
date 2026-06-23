@@ -1,4 +1,5 @@
 import { PageHero } from "@/components/PageHero";
+import { contactDetails } from "@/lib/siteContent";
 
 const termsPoints = [
   "The content on this website is provided for general information about Ziptrax Cleantech Private Limited, its battery lifecycle work, and its cleantech capabilities.",
@@ -18,19 +19,20 @@ export default function TermsAndConditionsPage() {
       />
 
       <section className="motion-card rounded-[32px] border border-emerald-100 bg-white p-8 shadow-[0_24px_60px_rgba(148,163,184,0.08)]">
-        <div className="space-y-4">
+        <ul className="space-y-4">
           {termsPoints.map((point) => (
-            <div key={point} className="motion-card rounded-[22px] border border-emerald-100 bg-slate-50 px-5 py-4">
+            <li key={point} className="flex gap-4 rounded-[24px] bg-slate-50 p-5">
+              <span className="mt-1 flex h-9 w-9 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">✓</span>
               <p className="text-sm leading-7 text-slate-600">{point}</p>
-            </div>
+            </li>
           ))}
-        </div>
+        </ul>
 
-        <div className="motion-card mt-6 rounded-[22px] border border-emerald-100 bg-emerald-50 px-5 py-4">
+        <div className="mt-8 rounded-[24px] border border-emerald-100 bg-emerald-50 px-6 py-5">
           <p className="text-sm leading-7 text-slate-700">
-            For formal commercial or legal queries, contact{" "}
-            <a href="mailto:hello@ziptrax.in" className="text-link font-semibold text-emerald-700 hover:text-emerald-800">
-              hello@ziptrax.in
+            For formal commercial, technical, or legal queries, contact{' '}
+            <a href={`mailto:${contactDetails.email}`} className="text-link font-semibold text-emerald-700 hover:text-emerald-800">
+              {contactDetails.email}
             </a>
             .
           </p>

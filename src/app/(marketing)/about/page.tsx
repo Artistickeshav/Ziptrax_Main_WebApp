@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
+import { TimelineCarousel } from "@/components/TimelineCarousel";
 import { aboutPrinciples } from "@/lib/siteContent";
 
 const milestones = [
@@ -19,7 +20,7 @@ const milestones = [
   },
   {
     year: "2018",
-    title: "AI and prototypes",
+    title: "Second-life prototypes",
     description:
       "Prototype batteries for different applications were built using second-life cells to validate use cases and collect real-world performance data.",
   },
@@ -36,8 +37,8 @@ export default function AboutPage() {
     <div className="space-y-16">
       <PageHero
         eyebrow="About"
-        title="A cleantech company story built around battery life extension and second-life value"
-        description="Ziptrax is positioned around lithium-ion lifecycle management, AI-driven monitoring, and a cradle-to-grave approach for EV and BESS battery systems."
+        title="A cleantech company built around battery life extension and second-life value"
+        description="Ziptrax is positioned around lithium-ion lifecycle management, ESG-aligned monitoring, and a cradle-to-grave approach for EV and BESS battery systems."
         actions={
           <Link
             href="/contact"
@@ -68,8 +69,8 @@ export default function AboutPage() {
           <div className="image-frame motion-card overflow-hidden rounded-[30px] border border-emerald-100 bg-white">
             <div className="relative aspect-[4/3]">
               <Image
-                src="/images/about-team.jpg"
-                alt="Team working on clean technology and battery systems"
+                src="/images/positioning-image.png"
+                alt="Positioning image for Ziptrax technology and battery circularity"
                 fill
                 sizes="(max-width: 1024px) 100vw, 45vw"
                 className="image-zoom object-cover"
@@ -86,21 +87,62 @@ export default function AboutPage() {
 
       <section className="space-y-8">
         <SectionHeader
+          eyebrow="Founders & core team"
+          title="Leadership guided by battery circularity, ESG, and product execution"
+          description="A practical management team combining deep battery systems, corporate responsibility, and commercialization experience."
+        />
+        <div className="grid gap-6 lg:grid-cols-2">
+          <article className="soft-card motion-card bg-white">
+            <div className="grid gap-4 lg:grid-cols-[100px_1fr] items-center">
+              <div className="overflow-hidden rounded-[24px] border border-slate-200 bg-slate-100">
+                <Image
+                  src="/images/RohanSingh-Founder.png"
+                  alt="Rohan Singh"
+                  width={160}
+                  height={160}
+                  className="h-24 w-24 object-cover"
+                />
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700">Mr Rohan Singh</p>
+                <p className="mt-2 text-lg font-semibold text-slate-900">CEO & Founder</p>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  B.Tech BITS Pilani 2012, Executive Education - HBS, 12+ years experience in battery systems and cleantech, former Dell and IESA leader, with a startup exit acquired in 2018.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article className="soft-card motion-card bg-white">
+            <div className="grid gap-4 lg:grid-cols-[100px_1fr] items-center">
+              <div className="overflow-hidden rounded-[24px] border border-slate-200 bg-slate-100">
+                <Image
+                  src="/images/SoniaSinghCoFounder.png"
+                  alt="Sonia Singh"
+                  width={160}
+                  height={160}
+                  className="h-24 w-24 object-cover"
+                />
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700">Ms Sonia Singh</p>
+                <p className="mt-2 text-lg font-semibold text-slate-900">CBO & Co-Founder</p>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  B.Sc and M.Sc in Sociology, PGDM in Marketing, 20+ years in CSR and ESG projects, member of the NITI Aayog Battery Circular Economy committee.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section className="space-y-8">
+        <SectionHeader
           eyebrow="Timeline"
           title="The company’s progression from early research to commercialization"
           description="This timeline shows how Ziptrax moved from research to battery lifecycle deployment and second-life solutions."
         />
-        <div className="grid gap-4 lg:grid-cols-2">
-          {milestones.map((milestone) => (
-            <article key={milestone.year} className="soft-card motion-card bg-white">
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-emerald-700">
-                {milestone.year}
-              </p>
-              <h2 className="mt-3 text-xl font-semibold text-slate-900">{milestone.title}</h2>
-              <p className="mt-2 text-sm leading-7 text-slate-600">{milestone.description}</p>
-            </article>
-          ))}
-        </div>
+        <TimelineCarousel milestones={milestones} />
       </section>
     </div>
   );

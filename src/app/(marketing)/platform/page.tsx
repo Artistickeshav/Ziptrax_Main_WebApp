@@ -8,17 +8,17 @@ const platformDetails = [
   {
     title: "Cell auditing",
     description:
-      "Assess quality, condition, and residual value so lithium-ion assets can be sorted for reuse, repurposing, or recovery.",
+      "Verify cell and pack identity, chemistry, and certification so only safe, reuse-ready assets continue through the lifecycle.",
   },
   {
     title: "Remote performance monitoring",
     description:
-      "Bring AI-led analytics and IoT-enabled hardware into the loop to understand performance and extend safe, useful operating life.",
+      "Capture battery field behavior, temperature, and degradation signals so operators can detect issues before they become safety risks.",
   },
   {
     title: "Lifecycle decision support",
     description:
-      "Use clearer data to determine when a battery should stay in service, shift to second-life duty, or move toward recovery.",
+      "Use audit and performance data to decide whether a battery should remain in service, move to second-life use, or enter recovery.",
   },
 ];
 
@@ -27,19 +27,19 @@ const technologyApplications = [
     name: "Investyz",
     fit: "Infrastructure intelligence layer",
     description:
-      "Investyz extends the Ziptrax technology story into blockchain-backed infrastructure investing, where cleantech assets such as EV charging, storage, and energy projects are packaged into a digital investment experience.",
+      "Investyz gives investors visibility into battery infrastructure projects, supporting funding for EV charging, storage, and circular energy assets.",
   },
   {
     name: "ZipBattery",
     fit: "Core diagnostics engine",
     description:
-      "ZipBattery is the clearest product expression of Ziptrax’s AI and IoT stack, turning battery telemetry into usable diagnostics, safety insight, and performance optimization.",
+      "ZipBattery audits batteries and cells using QR validation to confirm authenticity, chemistry, certification, and reuse suitability.",
   },
   {
     name: "Battery Aadhaar",
     fit: "Identity and traceability layer",
     description:
-      "Battery Aadhaar represents the digital passport layer of the platform, giving each EV battery a lifecycle identity for traceability, compliance, warranty, and health records.",
+      "Battery Aadhaar gives each battery a digital passport for traceability, compliance, warranty, and lifecycle history.",
   },
 ];
 
@@ -48,8 +48,8 @@ export default function PlatformPage() {
     <div className="space-y-16">
       <PageHero
         eyebrow="Technology"
-        title="AI-based battery lifecycle technology for EV, swapping, and BESS use cases"
-        description="Ziptrax uses AI and IoT-enabled hardware to monitor lithium-ion batteries, improve decision-making, and extend battery life across multiple deployment environments."
+        title="ESG-aligned battery lifecycle technology for EV, swapping, and BESS use cases"
+        description="Ziptrax combines battery auditing, field monitoring, and lifecycle decision support to keep lithium-ion cells safe, reusable, and compliant across EV and storage deployments."
         actions={
           <Link
             href="/workflow"
@@ -64,8 +64,8 @@ export default function PlatformPage() {
         <div className="space-y-6">
           <SectionHeader
             eyebrow="Capability map"
-            title="The Ziptrax platform story should stay practical"
-            description="The strongest message here is not generic software language. It is battery-specific lifecycle work: monitoring, auditing, repurposing, and supporting second-life lithium-ion operations with clearer technical insight."
+            title="Practical battery lifecycle capabilities"
+            description="Focus on audit, monitoring, reuse, and recovery. This page shows how Ziptrax turns battery data into safer, more traceable lifecycle decisions."
           />
           <div className="space-y-4">
             {platformPillars.map((pillar) => (
@@ -84,8 +84,8 @@ export default function PlatformPage() {
           <div className="image-frame motion-card overflow-hidden rounded-[32px] border border-emerald-100 bg-white shadow-[0_24px_60px_rgba(15,118,110,0.08)]">
             <div className="relative aspect-[4/3]">
               <Image
-                src="/images/technology-analytics.jpg"
-                alt="Battery analytics and monitoring interface"
+                src="/images/technology-section-image_main.png"
+                alt="Technology section main image"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="image-zoom object-cover"
@@ -106,8 +106,8 @@ export default function PlatformPage() {
       <section className="space-y-8">
         <SectionHeader
           eyebrow="Technology in products"
-          title="The flagship applications are how the platform becomes real"
-          description="These three products are not separate from the technology story. They are the practical product surfaces through which Ziptrax expresses monitoring, digital identity, and infrastructure intelligence."
+          title="These applications are the concrete product surfaces of the platform"
+          description="Each product reflects a specific platform capability: audit and verification, battery identity, and infrastructure visibility for circular battery operations."
         />
 
         <div className="grid gap-5 lg:grid-cols-3">
@@ -120,14 +120,17 @@ export default function PlatformPage() {
                 </span>
               </div>
               <p className="mt-4 text-sm leading-7 text-slate-600">{item.description}</p>
-              <div className="mt-6 flex min-h-[5.5rem] items-center rounded-3xl bg-emerald-950/95 border border-emerald-800/50 p-4 shadow-sm shadow-slate-950/30">
-                <Image
-                  src={flagshipApplications[index].logo}
-                  alt={`${item.name} logo`}
-                  width={200}
-                  height={72}
-                  className="h-16 w-auto object-contain"
-                />
+              <div className="mt-6 flex items-center justify-center">
+                <div className="relative h-28 w-full max-w-[22rem] overflow-hidden rounded-[2rem] bg-slate-100 p-4 shadow-[0_16px_30px_rgba(15,23,42,0.08)]">
+                  <div className={`relative h-full w-full overflow-hidden rounded-[1.75rem] p-3 ${item.name === "Investyz" ? "bg-slate-950 border border-slate-700" : "bg-slate-50 border border-slate-200"}`}>
+                    <Image
+                      src={flagshipApplications[index].logo}
+                      alt={`${item.name} logo`}
+                      fill
+                      className="object-contain"
+                    />
+                  </div>
+                </div>
               </div>
             </article>
           ))}

@@ -9,13 +9,13 @@ const impactApplications = [
     name: "Investyz",
     impact: "Unlocks participation in real infrastructure",
     description:
-      "Investyz broadens the impact story by connecting capital formation with physical cleantech infrastructure, helping EV charging, storage, and energy assets feel investable and visible.",
+      "Investyz broadens the impact narrative by connecting capital formation with physical cleantech infrastructure, helping EV charging, storage, and energy assets feel investable and visible.",
   },
   {
     name: "ZipBattery",
     impact: "Improves safety and battery utilization",
     description:
-      "ZipBattery directly supports safer operations, stronger performance, and longer battery usefulness by turning live battery behavior into actionable diagnostics.",
+      "ZipBattery directly supports safer operations and stronger battery utilization by verifying cell authenticity, chemistry, and compliance credentials through secure QR-based audits.",
   },
   {
     name: "Battery Aadhaar",
@@ -31,7 +31,7 @@ export default function ImpactPage() {
       <PageHero
         eyebrow="Impact"
         title="Battery circularity is not just sustainability language, it changes economics"
-        description="Ziptrax's cleantech story is strongest when it connects lifecycle management with real commercial outcomes: lower battery waste, more affordable deployment, stronger traceability, and smarter reuse of lithium-ion assets."
+        description="Ziptrax's cleantech impact is strongest when it connects lifecycle management with real commercial outcomes: lower battery waste, more affordable deployment, stronger traceability, and smarter reuse of lithium-ion assets."
         actions={
           <Link
             href="/about"

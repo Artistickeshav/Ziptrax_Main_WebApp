@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { contactDetails } from "@/lib/siteContent";
 
 const footerLinks = [
   { label: "Technology", href: "/platform" },
@@ -12,7 +13,7 @@ const footerLinks = [
 const socialLinks = [
   {
     label: "WhatsApp",
-    href: "#",
+    href: contactDetails.whatsappHref,
     icon: (
       <svg viewBox="0 0 24 24" aria-hidden="true" className="h-4 w-4 fill-current">
         <path d="M19.05 4.94A9.8 9.8 0 0 0 12.03 2C6.63 2 2.24 6.39 2.24 11.79c0 1.73.45 3.42 1.31 4.91L2 22l5.47-1.43a9.73 9.73 0 0 0 4.56 1.16h.01c5.39 0 9.79-4.39 9.79-9.79a9.72 9.72 0 0 0-2.78-7ZM12.04 20.1h-.01a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.24.85.86-3.16-.2-.33a8.15 8.15 0 0 1-1.25-4.36c0-4.48 3.65-8.13 8.14-8.13 2.17 0 4.21.84 5.74 2.38a8.07 8.07 0 0 1 2.39 5.76c0 4.48-3.65 8.13-8.14 8.13Zm4.46-6.08c-.24-.12-1.4-.69-1.62-.76-.22-.08-.38-.12-.54.12-.16.24-.62.76-.76.92-.14.16-.28.18-.52.06a6.58 6.58 0 0 1-1.94-1.2 7.22 7.22 0 0 1-1.34-1.66c-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.79-.2-.47-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 1.99 0 1.17.86 2.31.98 2.47.12.16 1.68 2.57 4.07 3.6.57.25 1.01.39 1.36.5.57.18 1.08.15 1.49.09.45-.07 1.4-.57 1.6-1.12.2-.55.2-1.02.14-1.12-.05-.1-.21-.16-.45-.28Z" />
@@ -21,7 +22,7 @@ const socialLinks = [
   },
   {
     label: "Facebook",
-    href: "#",
+    href: contactDetails.facebook,
     icon: (
       <svg viewBox="0 0 24 24" aria-hidden="true" className="h-4 w-4 fill-current">
         <path d="M13.5 21v-7.03h2.36l.35-2.74H13.5V9.48c0-.79.22-1.33 1.35-1.33h1.45V5.7c-.25-.03-1.1-.1-2.1-.1-2.08 0-3.5 1.27-3.5 3.61v2.02H8.35v2.74h2.35V21h2.8Z" />
@@ -30,7 +31,7 @@ const socialLinks = [
   },
   {
     label: "Instagram",
-    href: "#",
+    href: contactDetails.instagram,
     icon: (
       <svg viewBox="0 0 24 24" aria-hidden="true" className="h-4 w-4 fill-current">
         <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 1.8A3.96 3.96 0 0 0 3.8 7.75v8.5a3.96 3.96 0 0 0 3.95 3.95h8.5a3.96 3.96 0 0 0 3.95-3.95v-8.5a3.96 3.96 0 0 0-3.95-3.95h-8.5Zm8.93 1.35a1.08 1.08 0 1 1 0 2.16 1.08 1.08 0 0 1 0-2.16ZM12 6.86A5.14 5.14 0 1 1 6.86 12 5.15 5.15 0 0 1 12 6.86Zm0 1.8A3.34 3.34 0 1 0 15.34 12 3.34 3.34 0 0 0 12 8.66Z" />
@@ -39,7 +40,7 @@ const socialLinks = [
   },
   {
     label: "X",
-    href: "#",
+    href: contactDetails.x,
     icon: (
       <svg viewBox="0 0 24 24" aria-hidden="true" className="h-4 w-4 fill-current">
         <path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.25l-4.9-7.42L5.56 22H2.45l7.24-8.28L1.8 2h6.4l4.43 6.78L18.9 2Zm-1.1 18.1h1.72L7.26 3.8H5.42l12.38 16.3Z" />
@@ -79,7 +80,7 @@ export function SiteFooter() {
                   Smarter battery lifecycle management for EV and energy storage.
                 </h2>
                 <p className="text-sm leading-6 text-slate-600">
-                  Ziptrax Cleantech Private Limited focuses on AI-enabled battery
+                  Ziptrax Cleantech Private Limited focuses on ESG-aligned battery
                   lifecycle management, second-life deployment, and cleaner
                   cradle-to-grave operations for lithium-ion systems.
                 </p>
@@ -88,10 +89,10 @@ export function SiteFooter() {
 
             <div className="flex flex-wrap gap-3">
               <a
-                href="mailto:hello@ziptrax.in"
+                href={`mailto:${contactDetails.email}`}
                 className="btn-primary inline-flex items-center justify-center rounded-full bg-emerald-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-emerald-700"
               >
-                hello@ziptrax.in
+                {contactDetails.email}
               </a>
             </div>
 
@@ -138,6 +139,8 @@ export function SiteFooter() {
                   <Link
                     key={link.href}
                     href={link.href}
+                    target="_blank"
+                    rel="noreferrer"
                     className="footer-link text-sm text-slate-600 hover:text-emerald-700"
                   >
                     {link.label}

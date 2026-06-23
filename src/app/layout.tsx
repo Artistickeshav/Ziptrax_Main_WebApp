@@ -17,7 +17,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Ziptrax Cleantech | Battery Lifecycle Intelligence",
   description:
-    "Ziptrax Cleantech Private Limited focuses on AI-enabled battery lifecycle management, second-life lithium-ion applications, and circular operations for EV and energy-storage ecosystems.",
+    "Ziptrax Cleantech Private Limited focuses on ESG-aligned battery lifecycle management, second-life lithium-ion applications, and circular operations for EV and energy-storage ecosystems.",
 };
 
 export default function RootLayout({
