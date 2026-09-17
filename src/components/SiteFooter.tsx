@@ -72,6 +72,7 @@ export function SiteFooter() {
                   alt="Ziptrax logo"
                   width={120}
                   height={40}
+                  style={{ width: "auto" }}
                   className="h-10 w-auto object-contain"
                 />
               </Link>

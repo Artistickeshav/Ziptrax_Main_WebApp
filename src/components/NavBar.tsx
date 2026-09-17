@@ -29,6 +29,7 @@ export default function NavBar() {
                 alt="Ziptrax logo"
                 width={164}
                 height={48}
+                style={{ width: "auto" }}
                 className="h-12 w-auto object-contain"
                 priority
               />
