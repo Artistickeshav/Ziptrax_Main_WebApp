@@ -9,7 +9,7 @@ The site explains Ziptrax’s focus on:
 - ESG monitoring, traceability, and compliance
 - Second-life lithium-ion battery applications
 - Refabrication, redeployment, and responsible recovery
-- Cleantech products including Investyz, ZipBattery, and Battery Aadhaar
+- Cleantech products including Investyz, EVTruLife, and ZipAsset
 
 ## Tech stack
 

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
-import { workflowSteps } from "@/lib/siteContent";
+import { evTruLifeHref, investyzHref, workflowSteps, zipAssetHref } from "@/lib/siteContent";
 
 const workflowNotes = [
   "Second-life batteries still retain useful capacity, so operational judgment matters before disposal.",
@@ -13,21 +13,24 @@ const workflowNotes = [
 const applicationMappings = [
   {
     name: "Investyz",
+    href: investyzHref,
     role: "Capital access for physical infrastructure",
     description:
       "Investyz belongs in the applications narrative because it connects the Ziptrax ecosystem to deployable real-world infrastructure such as EV charging, battery storage, renewable energy, and data centers.",
   },
   {
-    name: "ZipBattery",
-    role: "Operational monitoring in the field",
+    name: "EVTruLife",
+    href: evTruLifeHref,
+    role: "EV fleet operations",
     description:
-      "ZipBattery supports the daily application layer by verifying cell and battery authenticity through secure QR audit data, helping operators confirm chemistry, credentials, and compliance before reuse.",
+      "EVTruLife connects the applications narrative to EV fleet management. Visit EVChamp to learn more.",
   },
   {
-    name: "Battery Aadhaar",
-    role: "Lifecycle record across stakeholders",
+    name: "ZipAsset",
+    href: zipAssetHref,
+    role: "EV charging infrastructure deployment",
     description:
-      "Battery Aadhaar fits the workflow by carrying the battery’s identity, compliance, warranty, and lifecycle history across usage, servicing, redeployment, and recovery.",
+      "ZipAsset offers AC and DC chargers from 6 kW to 240 kW for homes, businesses, fleets, and travel hubs.",
   },
 ];
 
@@ -106,7 +109,15 @@ export default function WorkflowPage() {
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-emerald-700">
                 {item.role}
               </p>
-              <h2 className="mt-3 text-2xl font-semibold text-slate-900">{item.name}</h2>
+              <h2 className="mt-3 text-2xl font-semibold text-slate-900">
+                {item.href ? (
+                  <a href={item.href} target="_blank" rel="noreferrer" className="hover:text-emerald-700">
+                    {item.name}
+                  </a>
+                ) : (
+                  item.name
+                )}
+              </h2>
               <p className="mt-3 text-sm leading-7 text-slate-600">{item.description}</p>
             </article>
           ))}

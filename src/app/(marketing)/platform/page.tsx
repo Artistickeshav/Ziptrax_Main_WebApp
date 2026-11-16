@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
-import { flagshipApplications, platformPillars } from "@/lib/siteContent";
+import { evTruLifeHref, flagshipApplications, investyzHref, platformPillars, zipAssetHref } from "@/lib/siteContent";
 
 const platformDetails = [
   {
@@ -25,21 +25,24 @@ const platformDetails = [
 const technologyApplications = [
   {
     name: "Investyz",
+    href: investyzHref,
     fit: "Infrastructure intelligence layer",
     description:
       "Investyz gives investors visibility into battery infrastructure projects, supporting funding for EV charging, storage, and circular energy assets.",
   },
   {
-    name: "ZipBattery",
-    fit: "Core diagnostics engine",
+    name: "EVTruLife",
+    href: evTruLifeHref,
+    fit: "EV fleet management",
     description:
-      "ZipBattery audits batteries and cells using QR validation to confirm authenticity, chemistry, certification, and reuse suitability.",
+      "EVTruLife is EVChamp's EV fleet management offering. Visit its website to learn more.",
   },
   {
-    name: "Battery Aadhaar",
-    fit: "Identity and traceability layer",
+    name: "ZipAsset",
+    href: zipAssetHref,
+    fit: "EV charging hardware",
     description:
-      "Battery Aadhaar gives each battery a digital passport for traceability, compliance, warranty, and lifecycle history.",
+      "ZipAsset offers AC and DC EV chargers from 6 kW to 240 kW for homes, businesses, fleets, and travel hubs.",
   },
 ];
 
@@ -114,7 +117,15 @@ export default function PlatformPage() {
           {technologyApplications.map((item, index) => (
             <article key={item.name} className="soft-card motion-card bg-white">
               <div className="flex items-center justify-between gap-4">
-                <h2 className="text-2xl font-semibold text-slate-900">{item.name}</h2>
+                <h2 className="text-2xl font-semibold text-slate-900">
+                  {item.href ? (
+                    <a href={item.href} target="_blank" rel="noreferrer" className="hover:text-emerald-700">
+                      {item.name}
+                    </a>
+                  ) : (
+                    item.name
+                  )}
+                </h2>
                 <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-emerald-700">
                   {item.fit}
                 </span>
@@ -122,13 +133,19 @@ export default function PlatformPage() {
               <p className="mt-4 text-sm leading-7 text-slate-600">{item.description}</p>
               <div className="mt-6 flex items-center justify-center">
                 <div className="relative h-28 w-full max-w-[22rem] overflow-hidden rounded-[2rem] bg-slate-100 p-4 shadow-[0_16px_30px_rgba(15,23,42,0.08)]">
-                  <div className={`relative h-full w-full overflow-hidden rounded-[1.75rem] p-3 ${item.name === "Investyz" ? "bg-slate-950 border border-slate-700" : "bg-slate-50 border border-slate-200"}`}>
-                    <Image
-                      src={flagshipApplications[index].logo}
-                      alt={`${item.name} logo`}
-                      fill
-                      className="object-contain"
-                    />
+                  <div className={`relative h-full w-full overflow-hidden rounded-[1.75rem] p-3 ${item.name === "Investyz" || item.name === "ZipAsset" ? "bg-slate-950 border border-slate-700" : "bg-slate-50 border border-slate-200"}`}>
+                    {flagshipApplications[index].logo ? (
+                      <Image
+                        src={flagshipApplications[index].logo}
+                        alt={`${item.name} logo`}
+                        fill
+                        className="object-contain"
+                      />
+                    ) : (
+                      <span className="flex h-full items-center justify-center font-heading text-2xl font-semibold text-emerald-700">
+                        {item.name}
+                      </span>
+                    )}
                   </div>
                 </div>
               </div>

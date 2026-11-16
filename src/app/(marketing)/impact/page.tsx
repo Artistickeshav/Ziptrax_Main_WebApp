@@ -2,26 +2,29 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
-import { impactPoints, impactStats } from "@/lib/siteContent";
+import { evTruLifeHref, impactPoints, impactStats, investyzHref, zipAssetHref } from "@/lib/siteContent";
 
 const impactApplications = [
   {
     name: "Investyz",
+    href: investyzHref,
     impact: "Unlocks participation in real infrastructure",
     description:
       "Investyz broadens the impact narrative by connecting capital formation with physical cleantech infrastructure, helping EV charging, storage, and energy assets feel investable and visible.",
   },
   {
-    name: "ZipBattery",
-    impact: "Improves safety and battery utilization",
+    name: "EVTruLife",
+    href: evTruLifeHref,
+    impact: "Supports EV fleet operations",
     description:
-      "ZipBattery directly supports safer operations and stronger battery utilization by verifying cell authenticity, chemistry, and compliance credentials through secure QR-based audits.",
+      "EVTruLife brings EV fleet management into the cleantech ecosystem. Visit EVChamp to learn more.",
   },
   {
-    name: "Battery Aadhaar",
-    impact: "Strengthens traceability and compliance",
+    name: "ZipAsset",
+    href: zipAssetHref,
+    impact: "Expands EV charging access",
     description:
-      "Battery Aadhaar sharpens the governance side of impact through digital battery identity, lifecycle records, warranty support, and better accountability across stakeholders.",
+      "ZipAsset offers AC and DC chargers from 6 kW to 240 kW for homes, businesses, fleets, and travel hubs.",
   },
 ];
 
@@ -97,7 +100,15 @@ export default function ImpactPage() {
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-emerald-700">
                 {item.impact}
               </p>
-              <h2 className="mt-3 text-2xl font-semibold text-slate-900">{item.name}</h2>
+              <h2 className="mt-3 text-2xl font-semibold text-slate-900">
+                {item.href ? (
+                  <a href={item.href} target="_blank" rel="noreferrer" className="hover:text-emerald-700">
+                    {item.name}
+                  </a>
+                ) : (
+                  item.name
+                )}
+              </h2>
               <p className="mt-3 text-sm leading-7 text-slate-600">{item.description}</p>
             </article>
           ))}

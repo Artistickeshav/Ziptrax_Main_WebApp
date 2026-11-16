@@ -122,32 +122,36 @@ export const partnerMarquee = [
   { name: "SungEel", logo: "/assets/logos/partners/sungeel.png" },
 ];
 
+export const evTruLifeHref = "https://evchamp.in/evtrulife";
+export const investyzHref = "https://www.investyz.com/";
+export const zipAssetHref = "https://zip-invest.vercel.app/";
+
 export const flagshipApplications = [
   {
     name: "Investyz",
     status: "Flagship application",
-    href: "https://www.investyz.com/",
+    href: investyzHref,
     cta: "Visit site",
     logo: "/assets/logos/investyz-logo.png",
     description:
       "Investyz is a Web3-based investment platform focused on Real World Assets and DePIN. It is designed to let users invest in physical infrastructure such as EV charging stations, battery storage systems, renewable energy projects, and data centers using Polygon, blockchain, and cleantech technologies.",
   },
   {
-    name: "ZipBattery",
+    name: "EVTruLife",
     status: "Flagship application",
-    href: "https://evchamp.in/zipbattery",
+    href: evTruLifeHref,
     cta: "Visit site",
-    logo: "/assets/logos/zipbattery-logo.png",
+    logo: null,
     description:
-      "ZipBattery is a cell and battery audit system that helps users verify authenticity, chemistry, BIS certificates, and other credentials by scanning the secure QR on each unit.",
+      "EVTruLife is EVChamp's EV fleet management offering. Visit its website to learn more.",
   },
   {
-    name: "Battery Aadhaar",
-    status: "Coming soon",
-    href: "",
-    cta: "Launching soon",
-    logo: "/assets/logos/battery-aadhaar-logo.png",
+    name: "ZipAsset",
+    status: "Flagship application",
+    href: zipAssetHref,
+    cta: "Visit site",
+    logo: "/assets/logos/zipasset-logo.png",
     description:
-      "Battery Aadhaar is a digital identity and passport for EV batteries that enables traceability, health monitoring, compliance, warranty management, and lifecycle tracking.",
+      "ZipAsset offers AC and DC EV chargers from 6 kW to 240 kW for homes, businesses, fleets, and travel hubs.",
   },
 ];
